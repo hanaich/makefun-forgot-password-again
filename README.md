@@ -1,6 +1,8 @@
 # makefun-forgot-password-again
 
-[![make.fun](https://img.shields.io/badge/make.fun-hanaich%2Fmakefun--forgot--password--again-blue)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
+[![make.fun · u-jackxyz72-forgot-your-password-again-the-one-line-99715355](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
+[![rank](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/hanaich/makefun-forgot-password-again/rank.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
+[![reward](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/hanaich/makefun-forgot-password-again/reward.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
 
 Entry for the make.fun bounty [Forgot Your Password Again: The One-Line Excuse](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355) by [hanaich](https://github.com/hanaich).
 
